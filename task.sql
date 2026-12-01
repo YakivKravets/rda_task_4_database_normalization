@@ -1,5 +1,5 @@
 -- Create database and tables
-
+DROP DATABASE IF EXISTS ShopDB;
 CREATE DATABASE ShopDB;
 USE ShopDB;
 
@@ -33,6 +33,7 @@ CREATE TABLE ProductInventory (
     FOREIGN KEY (WarehouseID) REFERENCES Warehouses(ID),
     FOREIGN KEY (ProductID) REFERENCES Products(ID),
     PRIMARY KEY (ID)
+    UNIQUE (ProductID, WarehouseID)
 );
 
 -- Populate test data
