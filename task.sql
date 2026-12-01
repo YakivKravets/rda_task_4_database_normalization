@@ -32,7 +32,7 @@ CREATE TABLE ProductInventory (
     WarehouseID INT,
     FOREIGN KEY (WarehouseID) REFERENCES Warehouses(ID),
     FOREIGN KEY (ProductID) REFERENCES Products(ID),
-    PRIMARY KEY (ID)
+    PRIMARY KEY (ID),
     UNIQUE (ProductID, WarehouseID)
 );
 
